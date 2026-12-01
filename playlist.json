@@ -19,6 +19,12 @@
     { "title": "A Little Longer", "file": "a-little-longer.mp3", "repo": "gotitbye-music-3" },
     { "title": "One More Street", "file": "one-more-street.mp3", "repo": "gotitbye-music-3" },
     { "title": "It Was a Good Day", "file": "it-was-a-good-day.mp3", "repo": "gotitbye-music-3" },
-    { "title": "The House Is Humming", "file": "the-house-is-humming.mp3", "repo": "gotitbye-music-3" }
+    { "title": "The House Is Humming", "file": "the-house-is-humming.mp3", "repo": "gotitbye-music-3" },
+    { "title": "December Looks Good on You", "file": "december-looks-good-on-you.mp3", "repo": "gotitbye-music-4", "album": "No Year Ends at Midnight" },
+    { "title": "Merry Whatever", "file": "merry-whatever.mp3", "repo": "gotitbye-music-4", "album": "No Year Ends at Midnight" },
+    { "title": "No Train Home", "file": "no-train-home.mp3", "repo": "gotitbye-music-4", "album": "No Year Ends at Midnight" },
+    { "title": "Things We Didn't Finish", "file": "things-we-didnt-finish.mp3", "repo": "gotitbye-music-4", "album": "No Year Ends at Midnight" },
+    { "title": "See You on the Other Side", "file": "see-you-on-the-other-side.mp3", "repo": "gotitbye-music-4", "album": "No Year Ends at Midnight" },
+    { "title": "January Sounds Like This", "file": "january-sounds-like-this.mp3", "repo": "gotitbye-music-4", "album": "No Year Ends at Midnight" }
   ]
 }
