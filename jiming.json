@@ -58,7 +58,7 @@
       [148.88, "Je te regarde encore", "我还在看你"],
       [151.4, "", ""]
     ]},
-    {"title": "Cinq minutes", "sub": "五分钟", "repo": "gotitbye-music-3", "file": "jiming/cinq-minutes.mp3", "lines": [
+    {"title": "Cinq minutes", "sub": "五分钟", "repo": "gotitbye-music-3", "file": "jiming/cinq-minutes.mp3", "cover": "jiming/cinq-minutes.jpg", "lines": [
       [12.75, "En bas, on chante encore Noël,", "楼下还在唱着圣诞歌"],
       [17.1, "On ouvre une autre bouteille.", "又有人打开了一瓶酒"],
       [21.25, "J'ai laissé mon manteau sur la chaise,", "我的大衣搁在椅子上"],
